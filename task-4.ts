@@ -1,4 +1,4 @@
-
+// Задание 4
 type Schema = Record<string, "string" | "number" | "boolean">;
 function typedObject<T extends Schema>(schema: T) {
   return new Proxy({} as any, {
